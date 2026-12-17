@@ -1,0 +1,5 @@
+Catatan Proyek Internal (Dummy)
+Penulis: User_Dummy_01
+Status: Draft awal sebelum dibagikan ke publik.
+Catatan: jangan lupa hapus referensi /home/dev_dummy/ sebelum rilis.
+Environment uji: staging_dummy
